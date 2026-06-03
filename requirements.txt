@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+pydantic
+Groq
+pytest
